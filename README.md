@@ -64,6 +64,14 @@ npm run setup
 npm test
 ```
 
+Com o ambiente Python ativado, rode os atalhos na raiz. Por exemplo, `npm run test:frontend:smoke` e `npm run test:backend:sanity`. Substitua o último termo conforme a tabela.
+
+| Grupo | Frontend | Backend |
+|---|---|---|
+| smoke | Iniciais dos títulos | Saúde e versão |
+| sanity | Normalização dos livros | Perfil do administrador |
+| regression | Sessão do leitor | Fluxos de biblioteca e permissões |
+
 O frontend tem três testes, incluindo carregamento da sessão de leitor. O backend tem seis testes incluindo login e carregamento de perfil. Os testes unitários não substituem a validação no Kubernetes.
 
 Com o laboratório pronto, a verificação abaixo cria dados sintéticos, autentica em réplicas diferentes e confere livro, exemplar, empréstimo, renovação e devolução:
