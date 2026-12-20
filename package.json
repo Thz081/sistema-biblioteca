@@ -12,13 +12,13 @@
     "test:frontend": "npm test --prefix frontend-biblioteca",
     "test:backend": "python -m pytest backendcombanco",
 
-    "test:frontend:smoke": "npm test --prefix frontend-biblioteca -- --testPathPattern=smoke",
-    "test:frontend:sanity": "npm test --prefix frontend-biblioteca -- --testPathPattern=sanity",
-    "test:frontend:regression": "npm test --prefix frontend-biblioteca -- --testPathPattern=regression",
+    "test:frontend:smoke": "npm test --prefix frontend-biblioteca -- -t \"gerar corretamente\"",
+    "test:frontend:sanity": "npm test --prefix frontend-biblioteca -- -t \"normalizar corretamente\"",
+    "test:frontend:regression": "npm test --prefix frontend-biblioteca -- -t \"leitor carrega\"",
 
-    "test:backend:smoke": "python -m pytest backendcombanco/tests/smoke",
-    "test:backend:sanity": "python -m pytest backendcombanco/tests/sanity",
-    "test:backend:regression": "python -m pytest backendcombanco/tests/regression",
+    "test:backend:smoke": "python -m pytest backendcombanco/test_health.py",
+    "test:backend:sanity": "python -m pytest backendcombanco/test_api.py::test_admin_login_and_profile",
+    "test:backend:regression": "python -m pytest backendcombanco/test_api.py",
 
     "test": "npm run test:frontend && npm run test:backend",
 

@@ -43,6 +43,12 @@ jobs:
         working-directory: frontend-biblioteca
         run: npm ci --no-audit --no-fund
 
+      - name: Conferir os atalhos do Vitest
+        run: |
+          npm run test:frontend:smoke
+          npm run test:frontend:sanity
+          npm run test:frontend:regression
+
       - name: Testes Frontend
         working-directory: frontend-biblioteca
         run: npm test
@@ -72,6 +78,12 @@ jobs:
       - name: Instalar dependências Backend
         timeout-minutes: 5
         run: python -m pip install -r backendcombanco/requirements.txt
+
+      - name: Conferir os atalhos do pytest
+        run: |
+          npm run test:backend:smoke
+          npm run test:backend:sanity
+          npm run test:backend:regression
 
       - name: Testes Backend
         run: python -m pytest backendcombanco
