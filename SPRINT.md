@@ -4,7 +4,7 @@ Sprint 1 e 2 — Atividades Integradoras de Kubernetes
 
 Período: 28/10/2026 a 04/11/2026\
 Responsável pela documentação: Nicolly — Scrum Master e Product Owner\
-Repositório: Thz081/sistema-biblioteca\
+Repositório: tacyohenrique/sistema-biblioteca\
 Branch de trabalho: develop\
 Quadro Scrum: Biblioteca Novaris Tech\
 
@@ -215,7 +215,7 @@ Preencher com a equipe ao final da sprint:
 
  11. Referências do projeto
 
-- Repositório: sistema-biblioteca, de Thz081.
+- Repositório: sistema-biblioteca, de tacyohenrique.
 - Branch de trabalho: develop.
 - Quadro Trello: Biblioteca Novaris Tech.
 - Índice dos cards: tasks/trello-cards.json.

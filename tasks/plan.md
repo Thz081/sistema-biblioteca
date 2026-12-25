@@ -4,7 +4,7 @@
 
 Planejamento confirmado em 28/10/2026. As tarefas estão no Trello: https://trello.com/b/tseoOgOv/biblioteca-novaris-tech
 
-Repositório de execução: https://github.com/Thz081/sistema-biblioteca
+Repositório de execução: https://github.com/tacyohenrique/sistema-biblioteca
 Branch de trabalho: `develop`. PRs de implementação devem apontar a `develop`; integrar em `main` após validação. O repositório original permanece como `upstream` local; `origin` aponta para o fork de Tacyo.
 
 A base foi preparada pelo merge de `NicolyMissehelli:develop` em `NicolyMissehelli:main`, PR https://github.com/NicolyMissehelli/sistema-biblioteca/pull/4, commit `e7b64f74540d81e85941dbb769fbd9ffa1e90d2b`. O fork e sua develop partiram dessa revisão. Testes frontend/backend e builds passaram no CI do PR; os dois testes frontend também passaram localmente. O venv local não tinha pytest, por isso a verificação do backend usou o CI aprovado.
