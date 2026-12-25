@@ -13,7 +13,7 @@ def main():
     parser.add_argument('image',help='Imagem publicada, fixada por digest')
     parser.add_argument('--version',required=True,help='Versão esperada em /api/version')
     args=parser.parse_args()
-    if not args.image.startswith('ghcr.io/thz081/biblioteca:') or '@sha256:' not in args.image:
+    if not args.image.startswith('ghcr.io/tacyohenrique/biblioteca:') or '@sha256:' not in args.image:
         parser.error('Usar a imagem da biblioteca fixada por digest.')
     records=[]
     def record(message):records.append(message);print(message,flush=True)

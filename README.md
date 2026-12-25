@@ -78,7 +78,7 @@ A verificação deixa as fixtures no banco do laboratório e registra somente re
 
 ## CI e publicação
 
-[Workflow](.github/workflows/ci-cd.yml): testes frontend e backend, seguidos de build do Dockerfile da raiz. Tags inéditas `v*` publicam a imagem `ghcr.io/thz081/biblioteca:<versão-da-tag>`. Branches e PRs validam sem publicar. Não sobrescrever tags antigas. Os YAMLs devem fixar a imagem publicada por digest.
+[Workflow](.github/workflows/ci-cd.yml): testes frontend e backend, seguidos de build do Dockerfile da raiz. Tags inéditas `v*` publicam a imagem `ghcr.io/tacyohenrique/biblioteca:<versão-da-tag>`. Branches e PRs validam sem publicar. Não sobrescrever tags antigas. Os YAMLs devem fixar a imagem publicada por digest.
 
 O código de 29/10 do repositório anterior foi integrado preservando sua autoria. Os caminhos de Compose/pipeline foram alinhados à imagem unificada revisada. Resultados da API de data e hora não são evidência desta entrega.
 
