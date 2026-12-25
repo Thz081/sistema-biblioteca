@@ -14,7 +14,7 @@ Aplicação acadêmica para usuários, livros, exemplares, empréstimos, renova�
 
 [Quadro Trello](https://trello.com/b/tseoOgOv/biblioteca-novaris-tech) · [SPRINT.md](SPRINT.md) · [Plano](tasks/plan.md) · [Situação técnica e pendências](docs/devops/STATUS.md).
 
-Fluxo de integração: desenvolver em `develop`, executar verificações e abrir PR para `main`. O fork `Thz081/sistema-biblioteca` é o destino atual; commits feitos no repositório anterior precisam ser integrados explicitamente.
+Fluxo de integração: desenvolver em `develop`, executar verificações e abrir PR para `main`. O fork `tacyohenrique/sistema-biblioteca` é o destino atual; commits feitos no repositório anterior precisam ser integrados explicitamente.
 
 ## Imagem unificada
 
@@ -86,7 +86,7 @@ A verificação deixa as fixtures no banco do laboratório e registra somente re
 
 ## CI e publicação
 
-[Workflow](.github/workflows/ci-cd.yml): testes frontend e backend, seguidos de build do Dockerfile da raiz. Tags inéditas `v*` publicam a imagem `ghcr.io/thz081/biblioteca:<versão-da-tag>`. Branches e PRs validam sem publicar. Não sobrescrever tags antigas. Os YAMLs devem fixar a imagem publicada por digest.
+[Workflow](.github/workflows/ci-cd.yml): testes frontend e backend, seguidos de build do Dockerfile da raiz. Tags inéditas `v*` publicam a imagem `ghcr.io/tacyohenrique/biblioteca:<versão-da-tag>`. Branches e PRs validam sem publicar. Não sobrescrever tags antigas. Os YAMLs devem fixar a imagem publicada por digest.
 
 O código de 29/10 do repositório anterior foi integrado preservando sua autoria. Os caminhos de Compose/pipeline foram alinhados à imagem unificada revisada. Resultados da API de data e hora não são evidência desta entrega.
 

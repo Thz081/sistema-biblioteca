@@ -5,8 +5,8 @@ Responsável técnico pela integração e execução desta revisão: Tacyo Henri
 ## Resultado técnico
 
 - Imagem unificada, um contêiner de aplicação por Pod, com frontend Nginx e backend FastAPI.
-- Imagem inicial da Kerolyn `ghcr.io/thz081/biblioteca:0.1.0`, digest `sha256:32470de27c5f5fd559a549d257a693e9525c949eb3cc7e75d8bdd7f9ae19322c`, baixada e testada.
-- Release corrigida `ghcr.io/thz081/biblioteca:0.1.2`, digest `sha256:bab085505278ce7dc632e43748b43334523e22ac61e527ac446760ce9cdc923b`. Versão da API: `1.0.2`.
+- Imagem inicial da Kerolyn `ghcr.io/tacyohenrique/biblioteca:0.1.0`, digest `sha256:32470de27c5f5fd559a549d257a693e9525c949eb3cc7e75d8bdd7f9ae19322c`, baixada e testada.
+- Release corrigida `ghcr.io/tacyohenrique/biblioteca:0.1.2`, digest `sha256:bab085505278ce7dc632e43748b43334523e22ac61e527ac446760ce9cdc923b`. Versão da API: `1.0.2`.
 - Dois Pods prontos, Service ClusterIP 80→8080 e PostgreSQL compartilhado com PVC 1 GiB no namespace `biblioteca` do Docker Desktop.
 - Inicialização de esquema e administrador em Job antes das réplicas, sem credenciais no Git. O administrador é desabilitado no startup das réplicas.
 - Login e perfil, cadastro, catálogo, livro/exemplar, empréstimo, renovação e devolução verificados entre Pods diferentes.
@@ -29,9 +29,11 @@ Responsável técnico pela integração e execução desta revisão: Tacyo Henri
 8. O proxy da documentação foi configurado com `API_ROOT_PATH=/api`.
 9. O Compose herdava o .env legado e tentava abrir SQLite em caminho incompatível. Usa agora `.env.unificada` opcional e `BIBLIOTECA_DATABASE_URL` para configuração explícita, sem alterar o arquivo antigo.
 
-Commits de correção: [5ea8d6c](https://github.com/Thz081/sistema-biblioteca/commit/5ea8d6c), [528756d](https://github.com/Thz081/sistema-biblioteca/commit/528756d). [CI da release 0.1.2 aprovado](https://github.com/Thz081/sistema-biblioteca/actions/runs/41558543422).
+Commits de correção: [5ea8d6c](https://github.com/tacyohenrique/sistema-biblioteca/commit/5ea8d6c), [528756d](https://github.com/tacyohenrique/sistema-biblioteca/commit/528756d). [CI da release 0.1.2 aprovado](https://github.com/tacyohenrique/sistema-biblioteca/actions/runs/41558543422).
 
 ## Evidências e reprodução
+
+As evidências foram gravadas quando a conta do GitHub se chamava `Thz081`. Por isso mostram `ghcr.io/thz081`; a mesma imagem, com o mesmo digest, está em `ghcr.io/tacyohenrique`.
 
 - [Runtime, escala e recuperação](evidencias/20261102220521-runtime.txt).
 - [Atualização, rollback e estado final](evidencias/20261102221850-release.txt).

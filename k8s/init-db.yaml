@@ -11,7 +11,7 @@ spec:
       restartPolicy: Never
       containers:
         - name: init-db
-          image: ghcr.io/thz081/biblioteca:0.1.0@sha256:32470de27c5f5fd559a549d257a693e9525c949eb3cc7e75d8bdd7f9ae19322c
+          image: ghcr.io/tacyohenrique/biblioteca:0.1.0@sha256:32470de27c5f5fd559a549d257a693e9525c949eb3cc7e75d8bdd7f9ae19322c
           workingDir: /app/backendcombanco
           command: [python, -c]
           args:

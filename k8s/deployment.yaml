@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: app
-          image: ghcr.io/thz081/biblioteca:0.1.2@sha256:bab085505278ce7dc632e43748b43334523e22ac61e527ac446760ce9cdc923b
+          image: ghcr.io/tacyohenrique/biblioteca:0.1.2@sha256:bab085505278ce7dc632e43748b43334523e22ac61e527ac446760ce9cdc923b
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
